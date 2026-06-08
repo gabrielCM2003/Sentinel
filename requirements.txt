@@ -1,0 +1,16 @@
+opencv-python
+numpy
+Pillow
+torch
+torchvision
+ultralytics
+facenet-pytorch
+faiss-cpu
+filterpy
+vosk
+sounddevice
+flask
+waitress
+adbutils
+scrcpy-client
+coremltools
